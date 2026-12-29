@@ -41,3 +41,24 @@ I'm an aspiring Software Engineer trying to keep up with the fast advancements w
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raphaelaugustindator@gmail.com)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphael-augustin-dator-042469459/)
+
+
+---
+
+## ✨ Get to Know Me!
+
+### 🎧 My Top Songs
+
+<p align="center">
+  <a href="https://open.spotify.com/track/3CElL3fvKRy99tXLtodIiN">
+    <img src="https://img.shields.io/badge/5150-Love_Fame_Tragedy-1E3A5F?style=for-the-badge&logo=spotify&logoColor=1DB954" />
+  </a>
+  <br>
+  <a href="https://open.spotify.com/track/7yrx5A6zDOsd7Bn02WvbLH">
+    <img src="https://img.shields.io/badge/Blame-Bastille-1E3A5F?style=for-the-badge&logo=spotify&logoColor=1DB954" />
+  </a>
+  <br>
+  <a href="https://open.spotify.com/track/7tW4qIHIZWMn28PMbHRBw3">
+    <img src="https://img.shields.io/badge/Vancouver-Kingfishr-1E3A5F?style=for-the-badge&logo=spotify&logoColor=1DB954" />
+  </a>
+</p>
