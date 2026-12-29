@@ -2,7 +2,7 @@
 
 ## 👤 About Me
 
-I'm an aspiring Software trying to keep up with the fast advancements with the field. 
+I'm an aspiring Software trying to keep up with the fast advancements within the field. 
 
 ## 🧰 Tech Stack
 
