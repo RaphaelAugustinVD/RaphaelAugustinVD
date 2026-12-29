@@ -42,6 +42,8 @@ I'm an aspiring Software Engineer trying to keep up with the fast advancements w
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raphael-augustin-dator-042469459/)
 
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/augustindator/)
+
 
 ---
 
